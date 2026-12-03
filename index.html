@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thunder- Country Explorer</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+  <div class="nav-in">
+    <a class="brand" href="#"><i></i>Thunder999</a>
+    <div class="links">
+      <a href="#">Home</a>
+      <a href="#results">Explore</a>
+      <a href="https://restcountries.com" target="_blank" rel="noopener">Country API</a>
+      <a href="https://open-meteo.com" target="_blank" rel="noopener">Weather API</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Search area -->
+<header class="hero">
+  <div class="hero-in">
+    <h1>Look up any country and check its weather</h1>
+    <p>Flag, population, capital, languages and live conditions in the capital city.</p>
+    <form class="search" id="form" role="search">
+      <input id="q" type="search" placeholder="Search a country, e.g. Japan" aria-label="Country name" autocomplete="off" required>
+      <button type="submit">Search</button>
+    </form>
+    <div class="chips" id="chips"></div>
+  </div>
+</header>
+
+<!-- Results -->
+<main id="results">
+  <div class="status" id="status">Search for a country to see its details.</div>
+  <section class="grid" id="grid" aria-live="polite"></section>
+</main>
+
+<!-- Footer -->
+<footer>
+  <div class="foot-in">
+    <span>&copy; <span id="yr"></span> Thunder- Country Explorer</span>
+    <span>Data from <a href="https://restcountries.com" target="_blank" rel="noopener">REST Countries</a> and <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a></span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
